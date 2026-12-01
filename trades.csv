@@ -1701,3 +1701,90 @@ date,strategy,ticker,side,shares,price,gross,slippage,avg_cost,realized_pnl,reas
 2026-11-27,FourPillar,GS,sell,0.001322,812.87,1.07,0.0,993.1318,-0.24,vol-target,engine
 2026-11-27,FourPillar,GOOGL,sell,0.003817,274.96,1.05,0.0,343.9228,-0.26,vol-target,engine
 2026-11-27,FourPillar,IBM,sell,0.005849,248.08,1.45,0.0,233.7425,0.08,vol-target,engine
+2026-11-30,OTP2.0,GS,sell,0.004346,830.53,3.61,0.0,1008.7061,-0.77,vol-target,engine
+2026-11-30,OTP2.0,JPM,sell,0.0144,322.31,4.64,0.0,338.9527,-0.24,vol-target,engine
+2026-11-30,OTP2.0,JNJ,sell,0.019174,270.96,5.2,0.01,258.3916,0.24,vol-target,engine
+2026-11-30,OTP2.0,IBM,sell,0.016964,245.24,4.16,0.0,244.1624,0.02,vol-target,engine
+2026-11-30,OTP2.0,GE,sell,0.013774,331.7,4.57,0.0,334.1032,-0.03,vol-target,engine
+2026-11-30,OTP2.0,GOOGL,sell,0.01284,295.16,3.79,0.0,343.9772,-0.63,vol-target,engine
+2026-11-30,OTP2.0,AVGO,sell,0.012088,324.3,3.92,0.0,368.831,-0.54,vol-target,engine
+2026-11-30,OTP2.0 AMA,JNJ,sell,0.018963,270.96,5.14,0.01,264.4,0.12,vol-target,engine
+2026-11-30,OTP2.0 AMA,AVGO,sell,0.013839,324.3,4.49,0.0,361.9329,-0.52,vol-target,engine
+2026-11-30,OTP2.0 AMA,GOOGL,sell,0.013859,295.16,4.09,0.0,343.636,-0.67,vol-target,engine
+2026-11-30,OTP2.0 AMA,GS,sell,0.004886,830.53,4.06,0.0,997.6393,-0.82,vol-target,engine
+2026-11-30,OTP2.0 AMA,GE,sell,0.013213,331.7,4.38,0.0,343.9485,-0.16,vol-target,engine
+2026-11-30,OTP2.0 AMA,IBM,sell,0.017229,245.24,4.23,0.0,249.824,-0.08,vol-target,engine
+2026-11-30,OTP2.0 AMA,JPM,sell,0.014914,322.31,4.81,0.0,341.5699,-0.29,vol-target,engine
+2026-11-30,FMTS,ROP,sell,1.156422,484.45,560.23,0.56,474.0536,12.02,rebalance,engine
+2026-11-30,FMTS,AM,buy,27.413824,20.7707,569.41,0.57,,,rebalance,engine
+2026-11-30,FMTS,AOS,sell,8.733029,67.4,588.61,0.59,63.9038,30.53,rebalance,engine
+2026-11-30,FMTS,RS,sell,1.241829,423.25,525.6,0.53,444.2838,-26.12,rebalance,engine
+2026-11-30,FMTS,BYD,sell,7.625568,79.11,603.26,0.6,76.8368,17.33,rebalance,engine
+2026-11-30,FMTS,VZ,buy,0.090646,47.2972,4.29,0.0,45.2852,,rebalance,engine
+2026-11-30,FMTS,SIRI,sell,1.781184,32.5325,57.95,0.06,30.8308,3.03,rebalance,engine
+2026-11-30,FMTS,KMI,buy,1.695944,32.012,54.29,0.05,32.9029,,rebalance,engine
+2026-11-30,FMTS,TDY,sell,0.867572,645.51,560.03,0.56,664.2936,-16.3,rebalance,engine
+2026-11-30,FMTS,EOG,buy,0.356777,151.6715,54.11,0.05,155.3252,,rebalance,engine
+2026-11-30,FMTS,GNTX,sell,27.763191,19.87,551.65,0.55,20.1101,-6.67,rebalance,engine
+2026-11-30,FMTS,SSD,sell,2.828494,201.5,569.94,0.57,197.0469,12.6,rebalance,engine
+2026-11-30,FMTS,CF,buy,4.764843,118.7887,566.01,0.57,,,rebalance,engine
+2026-11-30,FMTS,BMRN,buy,8.572392,65.1151,558.19,0.56,,,rebalance,engine
+2026-11-30,FMTS,GILD,buy,3.255882,175.2351,570.54,0.57,,,rebalance,engine
+2026-11-30,FMTS,CCK,buy,4.46806,123.7636,552.98,0.55,,,rebalance,engine
+2026-11-30,FMTS,PG,buy,3.270295,173.133,566.2,0.57,,,rebalance,engine
+2026-11-30,FMTS,CVX,buy,0.298348,212.202,63.31,0.06,225.4953,,rebalance,engine
+2026-11-30,FMTS,BMY,sell,8.964218,61.12,547.89,0.55,61.7717,-5.84,rebalance,engine
+2026-11-30,FMTS,OVV,buy,8.984873,62.5625,562.12,0.56,,,rebalance,engine
+2026-11-30,FMTS,ZBH,sell,5.624103,110.43,621.07,0.62,97.1571,74.65,rebalance,engine
+2026-11-30,FMTS,CMCSA,sell,1.821045,25.6256,46.67,0.05,23.6937,3.52,rebalance,engine
+2026-11-30,FMTS,NFG,buy,0.260471,74.4544,19.39,0.02,78.7086,,rebalance,engine
+2026-11-30,FMTS,OGE,buy,11.15049,50.9309,567.9,0.57,,,rebalance,engine
+2026-11-30,FMTS,SNA,sell,1.587002,362.98,576.05,0.58,362.402,0.92,rebalance,engine
+2026-11-30,FMTS,T,buy,24.241207,23.1231,560.53,0.56,,,rebalance,engine
+2026-11-30,FMTS,INGR,sell,6.132314,91.91,563.62,0.56,96.8768,-30.46,rebalance,engine
+2026-11-30,FMTS,ABBV,buy,1.961805,291.3911,571.65,0.57,,,rebalance,engine
+2026-11-30,FMTS,EQT,buy,10.637057,52.042,553.57,0.55,,,rebalance,engine
+2026-11-30,Momentum,SNDK,sell,0.452671,94.395,42.73,0.04,1076.155,-444.41,rebalance,engine
+2026-11-30,Momentum,MRNA,sell,2.203764,199.33,439.28,0.44,221.0508,-47.87,rebalance,engine
+2026-11-30,Momentum,MRVL,sell,2.839141,138.47,393.14,0.39,171.5814,-94.01,rebalance,engine
+2026-11-30,Momentum,DELL,sell,1.239007,312.54,387.24,0.39,393.1728,-99.9,rebalance,engine
+2026-11-30,Momentum,MU,sell,0.583809,690.44,403.08,0.4,834.4236,-84.06,rebalance,engine
+2026-11-30,Momentum,CRL,sell,1.437518,327.93,471.41,0.47,338.8785,-15.74,rebalance,engine
+2026-11-30,Momentum,NUE,sell,1.752772,247.43,433.69,0.43,277.9276,-53.46,rebalance,engine
+2026-11-30,Momentum,CNC,sell,7.314854,65.58,479.71,0.48,66.5965,-7.44,rebalance,engine
+2026-11-30,Momentum,VTRS,sell,26.06627,19.7585,515.03,0.52,18.6887,27.89,rebalance,engine
+2026-11-30,Momentum,TWLO,sell,2.344206,178.78,419.1,0.42,207.8076,-68.05,rebalance,engine
+2026-11-30,Momentum,BE,sell,2.479782,168.11,416.88,0.42,196.4462,-70.27,rebalance,engine
+2026-11-30,Momentum,PSX,sell,1.769405,242.71,429.45,0.43,275.315,-57.69,rebalance,engine
+2026-11-30,Momentum,VLO,sell,1.275775,337.227,430.23,0.43,381.8415,-56.92,rebalance,engine
+2026-11-30,Momentum,INTC,sell,8.115012,55.72,452.17,0.45,60.03,-34.98,rebalance,engine
+2026-11-30,Momentum,ILMN,sell,2.147839,200.66,430.99,0.43,226.8066,-56.16,rebalance,engine
+2026-11-30,Momentum,AMD,sell,1.04245,489.19,509.96,0.51,467.3068,22.81,rebalance,engine
+2026-11-30,Momentum,MPC,sell,1.130735,367.93,416.03,0.42,430.8204,-71.11,rebalance,engine
+2026-11-30,Momentum,HUM,sell,1.185783,380.0,450.6,0.45,410.8204,-36.55,rebalance,engine
+2026-11-30,Momentum,STX,sell,0.819619,521.39,427.34,0.43,594.3538,-59.8,rebalance,engine
+2026-11-30,Momentum,RVTY,sell,3.21014,151.59,486.63,0.49,151.7516,-0.52,rebalance,engine
+2026-11-30,Momentum Daily,MRK,buy,2.821414,142.3022,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,HUM,buy,0.97098,413.4931,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,MU,buy,0.580906,691.1505,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,LLY,buy,0.287662,1395.7143,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,NTAP,buy,2.370522,169.3692,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,RVTY,buy,2.606865,154.0139,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,EXPD,buy,2.014021,199.3491,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,OKTA,buy,1.855191,216.4162,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,ILMN,buy,1.883151,213.203,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,DELL,buy,1.221353,328.7284,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,HPE,buy,8.983029,44.6947,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,PSX,buy,1.630987,246.1659,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,VLO,buy,1.180899,339.9896,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,AMD,buy,0.937613,428.2078,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,MPC,buy,1.079249,372.0117,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,PANW,buy,0.992901,404.364,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,APA,buy,8.575845,46.8168,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,MRNA,buy,1.645169,244.0438,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,CRL,buy,1.157086,346.9867,401.49,0.4,,,risk-on,engine
+2026-11-30,Momentum Daily,CRWD,buy,1.705034,235.4752,401.49,0.4,,,risk-on,engine
+2026-11-30,FourPillar,GE,sell,0.003047,331.7,1.01,0.0,347.8755,-0.05,vol-target,engine
+2026-11-30,FourPillar,JPM,sell,0.003203,322.31,1.03,0.0,350.5301,-0.09,vol-target,engine
+2026-11-30,FourPillar,JNJ,sell,0.004442,270.96,1.2,0.0,262.8672,0.04,vol-target,engine
+2026-11-30,FourPillar,IBM,sell,0.00489,245.24,1.2,0.0,233.7425,0.06,vol-target,engine
