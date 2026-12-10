@@ -1,15 +1,15 @@
 {
-  "nav": 8443.067988285158,
+  "nav": 8444.495268826035,
   "peak_nav": 10795.253794032136,
   "invested": 0.0,
   "risk_on": false,
-  "cash_dollars": 8443.067988285158,
+  "cash_dollars": 8444.495268826035,
   "invested_dollars": 0,
   "shares": {},
   "entry_prices": {},
   "target_weights": {},
   "last_prices": {},
-  "last_date": "2026-12-08",
+  "last_date": "2026-12-09",
   "last_selection_asof": "2026-11-01",
   "trading_cost": 97.3078178002637,
   "last_rebalance_date": "2026-11-30"
