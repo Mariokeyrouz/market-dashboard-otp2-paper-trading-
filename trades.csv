@@ -2033,3 +2033,19 @@ date,strategy,ticker,side,shares,price,gross,slippage,avg_cost,realized_pnl,reas
 2026-12-10,FourPillar,GE,buy,0.00522,335.0,1.75,0.0,347.6259,,trim,engine
 2026-12-10,FourPillar,IBM,buy,0.008375,278.38,2.33,0.0,234.4637,,trim,engine
 2026-12-10,FourPillar,GOOGL,buy,0.005465,271.98,1.49,0.0,342.7667,,trim,engine
+2026-12-11,OTP2.0,IBM,sell,0.016502,275.3,4.54,0.0,245.2568,0.5,vol-target,engine
+2026-12-11,OTP2.0,GE,sell,0.013398,346.19,4.64,0.0,334.1445,0.16,vol-target,engine
+2026-12-11,OTP2.0,GOOGL,sell,0.01249,268.85,3.36,0.0,341.5965,-0.91,vol-target,engine
+2026-12-11,OTP2.0,AVGO,sell,0.011758,350.8,4.12,0.0,366.9686,-0.19,vol-target,engine
+2026-12-11,OTP2.0,JPM,sell,0.014007,302.9,4.24,0.0,337.9005,-0.49,vol-target,engine
+2026-12-11,OTP2.0,JNJ,sell,0.018651,258.48,4.82,0.0,258.5648,-0.0,vol-target,engine
+2026-12-11,OTP2.0,GS,sell,0.004227,792.53,3.35,0.0,1001.0949,-0.88,vol-target,engine
+2026-12-11,OTP2.0 AMA,JPM,sell,0.014336,302.9,4.34,0.0,340.4112,-0.54,vol-target,engine
+2026-12-11,OTP2.0 AMA,GOOGL,sell,0.013323,268.85,3.58,0.0,341.236,-0.96,vol-target,engine
+2026-12-11,OTP2.0 AMA,GE,sell,0.012701,346.19,4.4,0.0,343.6212,0.03,vol-target,engine
+2026-12-11,OTP2.0 AMA,GS,sell,0.004696,792.53,3.72,0.0,990.3305,-0.93,vol-target,engine
+2026-12-11,OTP2.0 AMA,IBM,sell,0.016562,275.3,4.56,0.0,250.7189,0.41,vol-target,engine
+2026-12-11,OTP2.0 AMA,JNJ,sell,0.018229,258.48,4.71,0.0,264.3582,-0.11,vol-target,engine
+2026-12-11,OTP2.0 AMA,AVGO,sell,0.013303,350.8,4.67,0.0,360.2929,-0.13,vol-target,engine
+2026-12-11,FourPillar,IBM,sell,0.004319,275.3,1.19,0.0,235.218,0.17,vol-target,engine
+2026-12-11,FourPillar,JNJ,sell,0.003923,258.48,1.01,0.0,262.8738,-0.02,vol-target,engine
