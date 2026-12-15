@@ -5,12 +5,12 @@
   "gld_shares": 0.0,
   "entry_price": null,
   "entry_date": null,
-  "cash_dollars": 10190.688055696502,
-  "nav": 10190.688055696502,
+  "cash_dollars": 10194.147984549529,
+  "nav": 10194.147984549529,
   "trading_cost": 0.0,
-  "last_date": "2026-12-11",
-  "last_gld_price": 340.7900085449219,
-  "signal_tips_falling": false,
+  "last_date": "2026-12-15",
+  "last_gld_price": 338.5199890136719,
+  "signal_tips_falling": true,
   "signal_dxy_weak": false,
   "signal_regime_on": false
 }
