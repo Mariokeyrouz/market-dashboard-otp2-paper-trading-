@@ -1,8 +1,8 @@
 {
-  "last_date": "2026-12-16",
-  "nav": 9578.318969219206,
+  "last_date": "2026-12-21",
+  "nav": 9720.250722421646,
   "invested": 1.0,
-  "invested_dollars": 9578.318969219206,
+  "invested_dollars": 9720.250722421646,
   "n_rebalances": 0,
   "trading_cost": 0.0,
   "last_fmts_month": "2026-12",
@@ -10,19 +10,17 @@
   "sleeves": {
     "Gold": {
       "shares": {
-        "GLD": 3.7544265293831844
+        "GLD": 0.0
       },
-      "entry_prices": {
-        "GLD": 335.0899963378906
-      },
-      "cash_dollars": 1258.0707719818906,
-      "nav": 2516.1415439637813,
-      "invested": 0.5,
-      "hwm": 338.42999267578125,
+      "entry_prices": {},
+      "cash_dollars": 2511.732698216592,
+      "nav": 2511.732698216592,
+      "invested": 0.0,
+      "hwm": null,
       "stop_active": false,
-      "prev_tips_fall": true,
+      "prev_tips_fall": false,
       "prev_dxy_scalar": 0.5,
-      "trading_cost": 8.943498165320616
+      "trading_cost": 10.197551660801379
     },
     "SectorEW": {
       "shares": {
@@ -35,12 +33,12 @@
         "RSPH": 39.73970076370239,
         "RSPM": 39.39936061096191
       },
-      "cash_dollars": 2.509483472301126,
-      "nav": 2354.6075678602297,
+      "cash_dollars": 2.5107673118867786,
+      "nav": 2426.8178838173026,
       "trading_cost": 2.510183827267297
     },
     "FMTS": {
-      "nav": 2348.307389130569,
+      "nav": 2380.171218441016,
       "peak_nav": 2500.0,
       "invested": 1.0,
       "stopped_out": false,
@@ -89,21 +87,21 @@
     },
     "OTP2.0": {
       "invested": 0.3,
-      "cooldown": 1,
-      "consec_vix_fall": 1,
-      "consec_rvol_fall": 0,
-      "invested_dollars": 707.7787404793885,
-      "cash_dollars": 1651.4837277852398,
-      "nav": 2359.2624682646283,
-      "trading_cost": 2.414470664928734,
+      "cooldown": 0,
+      "consec_vix_fall": 4,
+      "consec_rvol_fall": 2,
+      "invested_dollars": 720.4586765840205,
+      "cash_dollars": 1681.0702453627146,
+      "nav": 2401.528921946735,
+      "trading_cost": 2.443226142358445,
       "shares": {
-        "GE": 0.30591770114921696,
-        "GS": 0.11096619739636303,
-        "GOOGL": 0.3202836372637104,
-        "AVGO": 0.27244327754156994,
-        "IBM": 0.49086010721097983,
-        "JPM": 0.32158707593801783,
-        "JNJ": 0.445876980047247
+        "GE": 0.2939733568447153,
+        "GS": 0.10663359924043952,
+        "GOOGL": 0.30777838495498605,
+        "AVGO": 0.26180591887229787,
+        "IBM": 0.4716948150299538,
+        "JPM": 0.3090309317709694,
+        "JNJ": 0.4284680228436296
       },
       "entry_prices": {
         "GE": 347.2309063539402,
