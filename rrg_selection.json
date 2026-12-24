@@ -1,82 +1,82 @@
 {
-  "as_of": "2026-11-26",
+  "as_of": "2026-12-24",
   "n_holdings": 12,
   "strategy": "RRG top-N by score, equal weight, sector-capped",
   "holdings": {
-    "SPG": {
-      "ticker": "SPG",
-      "sector": "Real Estate",
-      "sector_etf": "XLRE",
-      "rrg_score": 100.0,
-      "quadrant": "Weakening",
-      "setup": "Weakening"
-    },
-    "ROP": {
-      "ticker": "ROP",
-      "sector": "Information Technology",
-      "sector_etf": "XLK",
-      "rrg_score": 98.4375,
-      "quadrant": "Leading",
-      "setup": "Leading"
-    },
-    "IDXX": {
-      "ticker": "IDXX",
-      "sector": "Health Care",
-      "sector_etf": "XLV",
-      "rrg_score": 98.21428571428572,
-      "quadrant": "Improving",
-      "setup": "Improving -> potential leader"
-    },
-    "CDNS": {
-      "ticker": "CDNS",
-      "sector": "Information Technology",
-      "sector_etf": "XLK",
-      "rrg_score": 96.875,
-      "quadrant": "Improving",
-      "setup": "Improving -> potential leader"
-    },
-    "PG": {
-      "ticker": "PG",
-      "sector": "Consumer Staples",
-      "sector_etf": "XLP",
-      "rrg_score": 96.66666666666669,
-      "quadrant": "Leading",
-      "setup": "Established leader"
-    },
-    "UDR": {
-      "ticker": "UDR",
-      "sector": "Real Estate",
-      "sector_etf": "XLRE",
-      "rrg_score": 96.55172413793105,
-      "quadrant": "Lagging",
-      "setup": "Lagging"
-    },
-    "DUK": {
-      "ticker": "DUK",
-      "sector": "Utilities",
-      "sector_etf": "XLU",
-      "rrg_score": 96.42857142857144,
-      "quadrant": "Leading",
-      "setup": "Leading"
-    },
     "DPZ": {
       "ticker": "DPZ",
       "sector": "Consumer Discretionary",
       "sector_etf": "XLY",
-      "rrg_score": 95.34883720930232,
+      "rrg_score": 100.0,
       "quadrant": "Improving",
       "setup": "Improving"
     },
-    "ZTS": {
-      "ticker": "ZTS",
-      "sector": "Health Care",
-      "sector_etf": "XLV",
-      "rrg_score": 94.64285714285714,
+    "SBAC": {
+      "ticker": "SBAC",
+      "sector": "Real Estate",
+      "sector_etf": "XLRE",
+      "rrg_score": 100.0,
+      "quadrant": "Improving",
+      "setup": "Improving"
+    },
+    "VZ": {
+      "ticker": "VZ",
+      "sector": "Communication Services",
+      "sector_etf": "XLC",
+      "rrg_score": 100.0,
+      "quadrant": "Weakening",
+      "setup": "Weakening"
+    },
+    "CLX": {
+      "ticker": "CLX",
+      "sector": "Consumer Staples",
+      "sector_etf": "XLP",
+      "rrg_score": 100.0,
+      "quadrant": "Improving",
+      "setup": "Improving"
+    },
+    "NKE": {
+      "ticker": "NKE",
+      "sector": "Consumer Discretionary",
+      "sector_etf": "XLY",
+      "rrg_score": 97.67441860465117,
       "quadrant": "Improving",
       "setup": "Improving -> potential leader"
     },
-    "KDP": {
-      "ticker": "KDP",
+    "FDS": {
+      "ticker": "FDS",
+      "sector": "Financials",
+      "sector_etf": "XLF",
+      "rrg_score": 97.1830985915493,
+      "quadrant": "Leading",
+      "setup": "Leading"
+    },
+    "WY": {
+      "ticker": "WY",
+      "sector": "Real Estate",
+      "sector_etf": "XLRE",
+      "rrg_score": 96.42857142857144,
+      "quadrant": "Lagging",
+      "setup": "Lagging"
+    },
+    "TMUS": {
+      "ticker": "TMUS",
+      "sector": "Communication Services",
+      "sector_etf": "XLC",
+      "rrg_score": 95.0,
+      "quadrant": "Improving",
+      "setup": "Improving"
+    },
+    "ERIE": {
+      "ticker": "ERIE",
+      "sector": "Financials",
+      "sector_etf": "XLF",
+      "rrg_score": 94.3661971830986,
+      "quadrant": "Leading",
+      "setup": "Established leader"
+    },
+    "PG": {
+      "ticker": "PG",
       "sector": "Consumer Staples",
       "sector_etf": "XLP",
       "rrg_score": 93.33333333333331,
@@ -87,15 +87,15 @@
       "ticker": "PEG",
       "sector": "Utilities",
       "sector_etf": "XLU",
-      "rrg_score": 92.85714285714286,
+      "rrg_score": 88.88888888888889,
       "quadrant": "Improving",
       "setup": "Improving -> potential leader"
     },
-    "MCD": {
-      "ticker": "MCD",
-      "sector": "Consumer Discretionary",
-      "sector_etf": "XLY",
-      "rrg_score": 90.69767441860463,
+    "NRG": {
+      "ticker": "NRG",
+      "sector": "Utilities",
+      "sector_etf": "XLU",
+      "rrg_score": 85.18518518518519,
       "quadrant": "Improving",
       "setup": "Improving"
     }
