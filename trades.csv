@@ -2266,3 +2266,37 @@ date,strategy,ticker,side,shares,price,gross,slippage,avg_cost,realized_pnl,reas
 2026-12-24,RRG,KDP,sell,23.331408,35.6656,832.13,0.83,35.6656,0.0,rebalance,engine
 2026-12-24,RRG,ERIE,buy,3.25437,251.0908,817.14,0.82,,,rebalance,engine
 2026-12-24,RRG,NKE,buy,24.729666,33.043,817.14,0.82,,,rebalance,engine
+2026-12-24,OTP2.0,GOOGL,sell,0.006405,292.91,1.88,0.0,340.1791,-0.3,vol-target,engine
+2026-12-24,OTP2.0,JPM,sell,0.007183,311.5,2.24,0.0,337.053,-0.18,vol-target,engine
+2026-12-24,OTP2.0,IBM,sell,0.008462,284.53,2.41,0.0,245.7714,0.33,vol-target,engine
+2026-12-24,OTP2.0,AVGO,sell,0.006029,398.38,2.4,0.0,366.7935,0.19,vol-target,engine
+2026-12-24,OTP2.0,JNJ,sell,0.009564,257.76,2.47,0.0,258.5344,-0.01,vol-target,engine
+2026-12-24,OTP2.0,GE,sell,0.00687,360.12,2.47,0.0,334.2492,0.18,vol-target,engine
+2026-12-24,OTP2.0,GS,sell,0.002168,819.19,1.78,0.0,996.7224,-0.38,vol-target,engine
+2026-12-24,OTP2.0 AMA,GOOGL,sell,0.006306,292.91,1.85,0.0,339.8557,-0.3,vol-target,engine
+2026-12-24,OTP2.0 AMA,JNJ,sell,0.008628,257.76,2.22,0.0,264.2134,-0.06,vol-target,engine
+2026-12-24,OTP2.0 AMA,AVGO,sell,0.006296,398.38,2.51,0.0,360.266,0.24,vol-target,engine
+2026-12-24,OTP2.0 AMA,GS,sell,0.002223,819.19,1.82,0.0,986.2498,-0.37,vol-target,engine
+2026-12-24,OTP2.0 AMA,IBM,sell,0.007839,284.53,2.23,0.0,251.1264,0.26,vol-target,engine
+2026-12-24,OTP2.0 AMA,JPM,sell,0.006785,311.5,2.11,0.0,339.5337,-0.19,vol-target,engine
+2026-12-24,OTP2.0 AMA,GE,sell,0.006012,360.12,2.16,0.0,343.5415,0.1,vol-target,engine
+2026-12-23,Momentum Daily,HPE,buy,8.285817,50.0,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,DELL,buy,1.147203,361.1308,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,NTAP,buy,2.04051,203.0328,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,EXPD,buy,2.055508,201.5514,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,MPC,buy,1.134748,365.0947,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,ILMN,buy,1.784643,232.1419,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,OKTA,buy,1.791131,231.3011,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,PANW,buy,0.83342,497.0966,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,MU,buy,0.536784,771.8011,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,CRL,buy,1.173352,353.0827,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,VLO,buy,1.126839,367.6573,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,RVTY,buy,2.622293,157.9878,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,PSX,buy,1.643933,252.0118,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,AMD,buy,0.848769,488.1076,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,HUM,buy,0.953907,434.3089,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,CRWD,buy,1.609976,257.3271,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,MRK,buy,3.001716,138.0179,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,LLY,buy,0.311366,1330.5592,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,APA,buy,9.956136,41.6116,414.29,0.41,,,risk-on,engine
+2026-12-23,Momentum Daily,MRNA,buy,1.641586,252.3721,414.29,0.41,,,risk-on,engine
