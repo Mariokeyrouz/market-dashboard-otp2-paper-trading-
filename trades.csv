@@ -2300,3 +2300,17 @@ date,strategy,ticker,side,shares,price,gross,slippage,avg_cost,realized_pnl,reas
 2026-12-23,Momentum Daily,LLY,buy,0.311366,1330.5592,414.29,0.41,,,risk-on,engine
 2026-12-23,Momentum Daily,APA,buy,9.956136,41.6116,414.29,0.41,,,risk-on,engine
 2026-12-23,Momentum Daily,MRNA,buy,1.641586,252.3721,414.29,0.41,,,risk-on,engine
+2026-12-29,OTP2.0,AVGO,buy,0.004187,397.98,1.67,0.0,366.8042,,vol-target,engine
+2026-12-29,OTP2.0,JPM,buy,0.004988,311.19,1.55,0.0,337.0457,,vol-target,engine
+2026-12-29,OTP2.0,JNJ,buy,0.006641,259.8,1.73,0.0,258.5345,,vol-target,engine
+2026-12-29,OTP2.0,GS,buy,0.001505,813.62,1.22,0.0,996.671,,vol-target,engine
+2026-12-29,OTP2.0,GE,buy,0.004771,354.47,1.69,0.0,334.2564,,vol-target,engine
+2026-12-29,OTP2.0,GOOGL,buy,0.004447,285.55,1.27,0.0,340.1648,,vol-target,engine
+2026-12-29,OTP2.0,IBM,buy,0.005876,284.51,1.67,0.0,245.7817,,vol-target,engine
+2026-12-29,OTP2.0 AMA,GOOGL,buy,0.004709,285.55,1.34,0.0,339.8478,,vol-target,engine
+2026-12-29,OTP2.0 AMA,JPM,buy,0.005067,311.19,1.58,0.0,339.5292,,vol-target,engine
+2026-12-29,OTP2.0 AMA,IBM,buy,0.005854,284.51,1.67,0.0,251.1313,,vol-target,engine
+2026-12-29,OTP2.0 AMA,GS,buy,0.00166,813.62,1.35,0.0,986.2231,,vol-target,engine
+2026-12-29,OTP2.0 AMA,GE,buy,0.00449,354.47,1.59,0.0,343.5439,,vol-target,engine
+2026-12-29,OTP2.0 AMA,JNJ,buy,0.006443,259.8,1.67,0.0,264.2126,,vol-target,engine
+2026-12-29,OTP2.0 AMA,AVGO,buy,0.004702,397.98,1.87,0.0,360.2729,,vol-target,engine
