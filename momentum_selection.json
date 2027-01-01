@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-01",
+  "as_of": "2026-12-01",
   "strategy": "single-stock momentum (blended 6&12m, top20, SPY trend gate)",
   "risk_on": false,
   "trend_note": "SPY below 10mo SMA",

@@ -2366,3 +2366,39 @@ date,strategy,ticker,side,shares,price,gross,slippage,avg_cost,realized_pnl,reas
 2026-12-30,Momentum Daily,CRWD,sell,1.609976,272.1,438.07,0.44,257.3271,23.78,risk-off,engine
 2026-12-30,Momentum Daily,PANW,sell,0.83342,522.92,435.81,0.44,497.0966,21.52,risk-off,engine
 2026-12-30,Momentum Daily,AMD,sell,0.848769,473.05,401.51,0.4,488.1076,-12.78,risk-off,engine
+2026-12-31,OTP2.0,AVGO,buy,0.011407,386.85,4.41,0.0,367.0694,,vol-target,engine
+2026-12-31,OTP2.0,JNJ,buy,0.018093,257.09,4.65,0.0,258.5358,,vol-target,engine
+2026-12-31,OTP2.0,GS,buy,0.004101,797.02,3.27,0.0,994.9138,,vol-target,engine
+2026-12-31,OTP2.0,GOOGL,buy,0.012117,281.25,3.41,0.0,339.6383,,vol-target,engine
+2026-12-31,OTP2.0,JPM,buy,0.013589,305.29,4.15,0.0,336.7891,,vol-target,engine
+2026-12-31,OTP2.0,IBM,buy,0.016009,279.22,4.47,0.0,246.1472,,vol-target,engine
+2026-12-31,OTP2.0,GE,buy,0.012998,340.96,4.43,0.0,334.4269,,vol-target,engine
+2026-12-31,OTP2.0 AMA,JNJ,buy,0.016633,257.09,4.28,0.0,264.1599,,vol-target,engine
+2026-12-31,OTP2.0 AMA,GS,buy,0.004285,797.02,3.42,0.0,984.5179,,vol-target,engine
+2026-12-31,OTP2.0 AMA,GE,buy,0.011589,340.96,3.95,0.0,343.6307,,vol-target,engine
+2026-12-31,OTP2.0 AMA,IBM,buy,0.015112,279.22,4.22,0.0,251.4557,,vol-target,engine
+2026-12-31,OTP2.0 AMA,AVGO,buy,0.012138,386.85,4.7,0.0,360.6079,,vol-target,engine
+2026-12-31,OTP2.0 AMA,JPM,buy,0.013081,305.29,3.99,0.0,339.2421,,vol-target,engine
+2026-12-31,OTP2.0 AMA,GOOGL,buy,0.012156,281.25,3.42,0.0,339.3101,,vol-target,engine
+2026-12-31,FMTS AMA,EW,buy,0.01163,103.63,1.21,0.0,105.4023,,vol-target,engine
+2026-12-31,FMTS AMA,LIN,buy,0.00227,499.12,1.13,0.0,521.4304,,vol-target,engine
+2026-12-31,FMTS AMA,MSA,buy,0.00631,185.99,1.17,0.0,187.2591,,vol-target,engine
+2026-12-31,FMTS AMA,COST,buy,0.001109,1051.37,1.17,0.0,1089.6454,,vol-target,engine
+2026-12-31,FMTS AMA,PG,buy,0.007215,172.63,1.25,0.0,174.1668,,vol-target,engine
+2026-12-31,FMTS AMA,GILD,buy,0.007315,163.84,1.2,0.0,174.7847,,vol-target,engine
+2026-12-31,FMTS AMA,CHD,buy,0.01087,107.3,1.17,0.0,112.1317,,vol-target,engine
+2026-12-31,FMTS AMA,CL,buy,0.012306,94.06,1.16,0.0,98.1746,,vol-target,engine
+2026-12-31,FMTS AMA,ARMK,buy,0.020102,59.46,1.2,0.0,59.6524,,vol-target,engine
+2026-12-31,FMTS AMA,KMI,buy,0.036205,33.37,1.21,0.0,33.7279,,vol-target,engine
+2026-12-31,FMTS AMA,TDY,buy,0.001793,653.41,1.17,0.0,670.4089,,vol-target,engine
+2026-12-31,FMTS AMA,EXEL,buy,0.017442,67.17,1.17,0.0,68.373,,vol-target,engine
+2026-12-31,FMTS AMA,KO,buy,0.012466,93.24,1.16,0.0,95.51,,vol-target,engine
+2026-12-31,FMTS AMA,ITT,buy,0.005168,222.89,1.15,0.0,229.3042,,vol-target,engine
+2026-12-31,FMTS AMA,MSI,buy,0.002287,565.59,1.29,0.0,556.2336,,vol-target,engine
+2026-12-31,FMTS AMA,ABBV,buy,0.004159,290.78,1.21,0.0,285.8726,,vol-target,engine
+2026-12-31,FMTS AMA,WTS,buy,0.003354,342.67,1.15,0.0,367.5378,,vol-target,engine
+2026-12-31,FMTS AMA,NDSN,buy,0.003704,317.18,1.17,0.0,336.3198,,vol-target,engine
+2026-12-31,FourPillar,JNJ,buy,0.004307,257.09,1.11,0.0,262.7116,,vol-target,engine
+2026-12-31,FourPillar,AVGO,buy,0.002632,386.85,1.02,0.0,381.3992,,vol-target,engine
+2026-12-31,FourPillar,IBM,buy,0.004742,279.22,1.32,0.0,236.4089,,vol-target,engine
+2026-12-31,FourPillar,GE,buy,0.002955,340.96,1.01,0.0,347.2876,,vol-target,engine

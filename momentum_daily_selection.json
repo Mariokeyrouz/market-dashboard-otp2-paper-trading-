@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-01",
+  "as_of": "2026-12-01",
   "strategy": "single-stock momentum (blended 6&12m, top20), unconditional \u2014 exposure timing handled daily by momentum_daily_strategy_engine.py",
   "n_holdings": 20,
   "holdings": {
@@ -7,161 +7,161 @@
       "target_weight": 0.05,
       "score_composite": 100.0,
       "score_momentum": 100.0,
-      "ret_6m": 382.63,
-      "ret_12m": 716.35,
+      "ret_6m": 416.63,
+      "ret_12m": 838.41,
       "sector": "Health Care"
-    },
-    "DELL": {
-      "target_weight": 0.05,
-      "score_composite": 99.1,
-      "score_momentum": 99.1,
-      "ret_6m": 103.68,
-      "ret_12m": 164.66,
-      "sector": "Information Technology"
     },
     "OKTA": {
       "target_weight": 0.05,
-      "score_composite": 98.8,
-      "score_momentum": 98.8,
-      "ret_6m": 182.74,
-      "ret_12m": 127.51,
+      "score_composite": 99.4,
+      "score_momentum": 99.4,
+      "ret_6m": 75.39,
+      "ret_12m": 169.14,
       "sector": "Information Technology"
     },
-    "HPE": {
+    "SN": {
       "target_weight": 0.05,
-      "score_composite": 98.3,
-      "score_momentum": 98.3,
-      "ret_6m": 92.53,
-      "ret_12m": 129.66,
-      "sector": "Information Technology"
+      "score_composite": 99.4,
+      "score_momentum": 99.4,
+      "ret_6m": 93.37,
+      "ret_12m": 141.57,
+      "sector": "Consumer Discretionary"
     },
-    "MU": {
+    "ROIV": {
       "target_weight": 0.05,
-      "score_composite": 98.2,
-      "score_momentum": 98.2,
-      "ret_6m": 71.13,
-      "ret_12m": 295.83,
-      "sector": "Information Technology"
+      "score_composite": 98.5,
+      "score_momentum": 98.5,
+      "ret_6m": 48.62,
+      "ret_12m": 114.18,
+      "sector": "Health Care"
     },
     "CRL": {
       "target_weight": 0.05,
       "score_composite": 98.2,
       "score_momentum": 98.2,
-      "ret_6m": 115.25,
-      "ret_12m": 99.59,
+      "ret_6m": 91.82,
+      "ret_12m": 94.59,
       "sector": "Health Care"
     },
     "MPC": {
       "target_weight": 0.05,
-      "score_composite": 98.0,
-      "score_momentum": 98.0,
-      "ret_6m": 80.29,
-      "ret_12m": 131.98,
+      "score_composite": 97.9,
+      "score_momentum": 97.9,
+      "ret_6m": 50.22,
+      "ret_12m": 94.6,
       "sector": "Energy"
     },
-    "CRWD": {
+    "PANW": {
       "target_weight": 0.05,
-      "score_composite": 97.6,
-      "score_momentum": 97.6,
-      "ret_6m": 124.73,
-      "ret_12m": 84.48,
+      "score_composite": 97.5,
+      "score_momentum": 97.5,
+      "ret_6m": 43.41,
+      "ret_12m": 112.47,
       "sector": "Information Technology"
-    },
-    "ILMN": {
-      "target_weight": 0.05,
-      "score_composite": 97.4,
-      "score_momentum": 97.4,
-      "ret_6m": 86.2,
-      "ret_12m": 91.02,
-      "sector": "Health Care"
     },
     "VLO": {
       "target_weight": 0.05,
-      "score_composite": 97.1,
-      "score_momentum": 97.1,
-      "ret_6m": 59.6,
-      "ret_12m": 140.7,
+      "score_composite": 96.1,
+      "score_momentum": 96.1,
+      "ret_6m": 39.78,
+      "ret_12m": 95.71,
       "sector": "Energy"
     },
     "PSX": {
       "target_weight": 0.05,
-      "score_composite": 96.8,
-      "score_momentum": 96.8,
-      "ret_6m": 59.86,
-      "ret_12m": 113.9,
+      "score_composite": 95.7,
+      "score_momentum": 95.7,
+      "ret_6m": 41.29,
+      "ret_12m": 84.25,
       "sector": "Energy"
     },
-    "NTAP": {
+    "TGT": {
       "target_weight": 0.05,
-      "score_composite": 96.3,
-      "score_momentum": 96.3,
-      "ret_6m": 80.77,
-      "ret_12m": 71.71,
-      "sector": "Information Technology"
-    },
-    "PANW": {
-      "target_weight": 0.05,
-      "score_composite": 96.2,
-      "score_momentum": 96.2,
-      "ret_6m": 104.03,
-      "ret_12m": 66.12,
-      "sector": "Information Technology"
+      "score_composite": 95.4,
+      "score_momentum": 95.4,
+      "ret_6m": 36.55,
+      "ret_12m": 95.25,
+      "sector": "Consumer Staples"
     },
     "RVTY": {
       "target_weight": 0.05,
-      "score_composite": 95.9,
-      "score_momentum": 95.9,
-      "ret_6m": 81.45,
-      "ret_12m": 68.17,
+      "score_composite": 94.7,
+      "score_momentum": 94.7,
+      "ret_6m": 47.32,
+      "ret_12m": 47.72,
       "sector": "Health Care"
     },
-    "AMD": {
+    "BDX": {
       "target_weight": 0.05,
-      "score_composite": 95.1,
-      "score_momentum": 95.1,
-      "ret_6m": 42.4,
-      "ret_12m": 97.1,
-      "sector": "Information Technology"
-    },
-    "LLY": {
-      "target_weight": 0.05,
-      "score_composite": 94.0,
-      "score_momentum": 94.0,
-      "ret_6m": 52.15,
-      "ret_12m": 65.32,
+      "score_composite": 94.7,
+      "score_momentum": 94.7,
+      "ret_6m": 49.27,
+      "ret_12m": 45.68,
       "sector": "Health Care"
     },
-    "MRK": {
+    "SWK": {
       "target_weight": 0.05,
-      "score_composite": 93.7,
-      "score_momentum": 93.7,
-      "ret_6m": 38.75,
-      "ret_12m": 79.01,
-      "sector": "Health Care"
-    },
-    "APA": {
-      "target_weight": 0.05,
-      "score_composite": 93.2,
-      "score_momentum": 93.2,
-      "ret_6m": 31.26,
-      "ret_12m": 139.87,
-      "sector": "Energy"
+      "score_composite": 94.5,
+      "score_momentum": 94.5,
+      "ret_6m": 41.37,
+      "ret_12m": 60.59,
+      "sector": "Industrials"
     },
     "HUM": {
       "target_weight": 0.05,
-      "score_composite": 92.0,
-      "score_momentum": 92.0,
-      "ret_6m": 76.1,
-      "ret_12m": 50.94,
+      "score_composite": 94.1,
+      "score_momentum": 94.1,
+      "ret_6m": 35.86,
+      "ret_12m": 70.27,
       "sector": "Health Care"
     },
-    "EXPD": {
+    "LNG": {
       "target_weight": 0.05,
-      "score_composite": 91.6,
-      "score_momentum": 91.6,
-      "ret_6m": 35.15,
-      "ret_12m": 64.83,
-      "sector": "Industrials"
+      "score_composite": 93.1,
+      "score_momentum": 93.1,
+      "ret_6m": 38.99,
+      "ret_12m": 50.67,
+      "sector": "Energy"
+    },
+    "MSI": {
+      "target_weight": 0.05,
+      "score_composite": 92.6,
+      "score_momentum": 92.6,
+      "ret_6m": 36.33,
+      "ret_12m": 49.61,
+      "sector": "Information Technology"
+    },
+    "BAX": {
+      "target_weight": 0.05,
+      "score_composite": 92.0,
+      "score_momentum": 92.0,
+      "ret_6m": 42.01,
+      "ret_12m": 42.46,
+      "sector": "Health Care"
+    },
+    "ABNB": {
+      "target_weight": 0.05,
+      "score_composite": 91.8,
+      "score_momentum": 91.8,
+      "ret_6m": 33.61,
+      "ret_12m": 52.24,
+      "sector": "Consumer Discretionary"
+    },
+    "APA": {
+      "target_weight": 0.05,
+      "score_composite": 91.7,
+      "score_momentum": 91.7,
+      "ret_6m": 29.94,
+      "ret_12m": 92.66,
+      "sector": "Energy"
+    },
+    "CRWD": {
+      "target_weight": 0.05,
+      "score_composite": 91.5,
+      "score_momentum": 91.5,
+      "ret_6m": 28.72,
+      "ret_12m": 84.81,
+      "sector": "Information Technology"
     }
   }
 }
